@@ -1,0 +1,33 @@
+# Development files
+node_modules/
+.vite/
+*.local
+
+# Source files (only dist is needed)
+src/
+!src/styles.css
+
+# Config files
+vite.config.ts
+tsconfig*.json
+eslint.config.js
+
+# Development files
+index.html
+public/
+*.log
+.DS_Store
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts (keep dist)
+dist/.vite
+

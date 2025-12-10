@@ -1,0 +1,5 @@
+/* Toast Library Styles */
+/* Import Tailwind directives - users need to have Tailwind configured in their project */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
